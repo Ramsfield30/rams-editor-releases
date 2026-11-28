@@ -28,7 +28,7 @@
 
 <p align="center">
   Write code, see the result instantly on a real device frame, and keep your work safe in Git.<br>
-  Built entirely on an Android phone, for people who code on their phone.
+  For people who code on their phone.
 </p>
 
 <p align="center">
