@@ -180,12 +180,6 @@ Apps installed from outside the Play Store show a standard warning. The APK is s
 </details>
 
 <details>
-<summary><b>The editor underlined something while I was still typing</b></summary>
-<br>
-It waits until you pause and until you leave the line. If you prefer no underlines at all, turn off <b>Check syntax while typing</b> in Settings.
-</details>
-
-<details>
 <summary><b>How do I connect GitHub?</b></summary>
 <br>
 Open the Git screen, tap the gear, and add your remote link, your name and email, and a personal access token. The token stays on your phone, and the app never includes it in a settings export.
