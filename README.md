@@ -209,17 +209,6 @@ No. The download continues from where it stopped, even after a lost connection o
 Message me on WhatsApp or Telegram below. A screenshot helps a lot.
 </details>
 
-<p align="center">
-  <img src="divider.svg" width="100%" alt="">
-</p>
-
-<h2 align="center">What is coming</h2>
-
-<p align="center">
-  A starter project that opens on first launch, more languages with live colors,<br>
-  exporting a whole project as one file, and more ways to make the editor yours.
-</p>
-
 <!-- Turn this on when your Ko-fi can receive money, and replace YOUR-NAME:
 <p align="center">
   <a href="https://ko-fi.com/YOUR-NAME">
