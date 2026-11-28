@@ -250,5 +250,5 @@ Message me on WhatsApp or Telegram below. A screenshot helps a lot.
 </p>
 
 <p align="center">
-  <sub>Made on a phone, by <b>Ramsfield</b></sub>
+  <sub>Made by <b>Ramsfield</b></sub>
 </p>
